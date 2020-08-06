@@ -5,3 +5,4 @@ channel buffer [深入浅出NIO之Channel、Buffer](https://www.jianshu.com/p/05
 socket [深入浅出NIO之Selector实现原理](https://www.jianshu.com/p/0d497fe5484a)
 ## Netty
 
+死锁的四个必要条件
